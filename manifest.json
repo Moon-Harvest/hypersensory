@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Hypersensory",
+  "version": "1.0.0",
+  "description": "Real time scope detection.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Check Scope Status"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/neutral.png"
+  },
+  "host_permissions": [
+  "<all_urls>"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "icons": {
+    "16": "icons/target16.png",
+    "32": "icons/target32.png",
+    "48": "icons/target48.png",
+    "128": "icons/target128.png"
+  }
+}
